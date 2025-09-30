@@ -1,0 +1,13 @@
+{
+    "compilerOptions": {
+        "outFile": "../public/bookmarklet.js",
+        "target": "es2020",
+        "module": "None",
+        "strict": true,
+        "esModuleInterop": true,
+        "forceConsistentCasingInFileNames": true
+    },
+    "include": [
+        "./src/main.ts"
+    ]
+}
